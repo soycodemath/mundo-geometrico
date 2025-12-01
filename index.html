@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mundo Geométrico</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="full-screen">
+    <img src="assets/images/logo.png" alt="Mundo Geométrico" class="logo" width="80px" height="80px">
+    <h1 class="game-title">Mundo Geométrico</h1>
+
+    <div class="form-container mb-4">
+      <form id="inicio-form">
+        <div class="mb-3">
+          <label for="nombre" class="form-label">¿Cuál es tu nombre?</label>
+          <input type="text" class="form-control" id="nombre" required minlength="2" maxlength="20">
+        </div>
+        <button type="submit" class="btn btn-success w-100">¡Comenzar aventura!</button>
+      </form>
+    </div>
+
+    <div class="ranking-container">
+      <h3 class="ranking-title">🏆 Top 5 Jugadores</h3>
+      <ul id="ranking-list" class="ranking-list">
+        <li><span>Cargando...</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Popup académico con escudo -->
+<div id="popup-academico" class="popup-overlay">
+  <div class="popup-content">
+    <img src="assets/images/escudo.png" alt="Escudo Universidad de Cartagena" class="popup-escudo" 
+         onerror="this.src='https://via.placeholder.com/80x80/0D47A1/FFFFFF?text=UNICARTAGENA'">
+    
+    <h3 class="popup-titulo">Universidad de Cartagena</h3>
+    
+    <p><strong>Módulo:</strong> Fundamentos de la educación virtual</p>
+    <p><strong>Actividad 2:</strong> Diseño de un recurso digital con breve guía de uso</p>
+    <p><strong>Integrantes:</strong> Mario Manuel Tapia Márquez</p>
+    <p><strong>Grupo:</strong> 152</p>
+    <p><strong>Tutor:</strong> Ivonne Pérez Bareño</p>
+    
+    <button id="btn-cerrar-popup" class="btn-cerrar">Aceptar</button>
+  </div>
+</div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+
+  <script>
+    // Cerrar popup al hacer clic en "Aceptar"
+    document.getElementById('btn-cerrar-popup').addEventListener('click', function() {
+      document.getElementById('popup-academico').style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>

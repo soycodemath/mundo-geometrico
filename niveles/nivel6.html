@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivel 6 - Mundo Geométrico</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/nivel6.css" />
+</head>
+<body>
+  <a href="../dashboard.html" class="back-btn">← Volver</a>
+
+  <div class="nivel-container">
+    <h2 class="nivel-titulo">Nivel 6: Misión Geométrica</h2>
+    
+    <div class="contador">Errores: <span id="errores">0</span>/3</div>
+    
+    <div class="mensaje" id="mensaje">¡Salva el planeta Geometrix! Resuelve los 5 acertijos.</div>
+
+    <div class="codigo-container">
+      <div class="codigo-titulo">Código de rescate:</div>
+      <div class="codigo" id="codigo">
+        <span>?</span><span>?</span><span>?</span><span>?</span><span>?</span>
+      </div>
+    </div>
+
+    <div class="acertijo-container" id="acertijo-container">
+      <!-- Se generará con JS -->
+    </div>
+
+    <button id="btn-reiniciar" class="btn-reiniciar d-none" onclick="window.location.reload()">
+      ↻ Reiniciar misión
+    </button>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/niveles/nivel6.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivel 5 - Mundo Geométrico</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/nivel5.css" />
+</head>
+<body>
+  <a href="../dashboard.html" class="back-btn">← Volver</a>
+
+  <div class="nivel-container">
+    <h2 class="nivel-titulo">Nivel 5: La Fábrica de Volúmenes</h2>
+    
+    <div class="contador">Errores: <span id="errores">0</span>/3</div>
+    
+    <div class="mensaje" id="mensaje"></div>
+
+    <div class="problema-container">
+      <img id="imagen-solido" class="solido-img" alt="Contenedor">
+
+      <div class="datos-problema" id="datos-problema">
+        <!-- Ej: "Un tanque cilíndrico tiene 4 cm de radio y 10 cm de altura..." -->
+      </div>
+
+      <div class="formula-ayuda" id="formula-ayuda">
+        <!-- Fórmula: V = π × r² × h -->
+      </div>
+
+      <div class="unidad-ayuda">💡 Recuerda: el volumen se mide en <strong>cm³</strong> o <strong>litros</strong> (1 L = 1000 cm³)</div>
+
+      <input type="number" id="respuesta-input" class="respuesta-input" step="0.01" placeholder="Escribe el volumen (en cm³)">
+      <button id="btn-enviar" class="btn-enviar">✅ Verificar</button>
+    </div>
+
+    <button id="btn-reiniciar" class="btn-reiniciar d-none" onclick="window.location.reload()">
+      ↻ Reiniciar nivel
+    </button>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/niveles/nivel5.js"></script>
+</body>
+</html>

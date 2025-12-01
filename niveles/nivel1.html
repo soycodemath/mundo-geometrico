@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivel 1 - Mundo Geométrico</title>
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <!-- Estilos globales (opcional, si usas algo común) -->
+  <link rel="stylesheet" href="../css/styles.css" />
+  <!-- ✅ Estilos específicos del nivel 1 -->
+  <link rel="stylesheet" href="../css/nivel1.css" />
+</head>
+<body>
+  <a href="../dashboard.html" class="back-btn">← Volver</a>
+
+  <div class="nivel-container">
+    <h2 class="nivel-titulo">Nivel 1: Exploradores del Espacio</h2>
+    
+    <div class="contador">Errores: <span id="errores">0</span>/3</div>
+    
+    <div class="mensaje" id="mensaje"></div>
+
+    <img id="imagen-solido" class="solido-img" alt="Sólido geométrico">
+
+    <div class="opciones" id="opciones"></div>
+
+    <button id="btn-reiniciar" class="btn-reiniciar d-none" onclick="window.location.reload()">
+      ↻ Reiniciar nivel
+    </button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/storage.js"></script>
+  <script src="../js/niveles/nivel1.js"></script>
+</body>
+</html>

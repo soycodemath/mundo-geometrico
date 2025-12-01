@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Diploma!</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <style>
+    body { 
+      background: #f5f5f5; 
+      font-family: 'Comic Sans MS', cursive; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .diploma {
+      background: url('../assets/images/diploma-bg.png') no-repeat center;
+      background-size: contain;
+      width: 90vmin;
+      height: 70vmin;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      border: 8px solid #d4af37;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .titulo {
+      font-size: 2.2rem;
+      color: #8b0000;
+      margin-bottom: 1.5rem;
+      text-shadow: 1px 1px 2px white;
+    }
+    .nombre {
+      font-size: 2.8rem;
+      color: #006400;
+      margin: 1rem 0;
+      font-weight: bold;
+    }
+    .texto {
+      font-size: 1.4rem;
+      color: #2c3e50;
+      max-width: 80%;
+    }
+    .btn-inicio {
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.5rem;
+      background: #388e3c;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="diploma">
+    <div class="titulo">DIPLOMA DE HONOR</div>
+    <div class="texto">Se otorga a</div>
+    <div class="nombre" id="nombre-jugador">[Nombre]</div>
+    <div class="texto">por convertirse en</div>
+    <div class="texto"><strong>MAESTRO/A DEL MUNDO GEOMÉTRICO</strong></div>
+    <a href="../index.html" class="btn-inicio">← Ir al inicio</a>
+  </div>
+
+  <script>
+    const nombre = localStorage.getItem('jugadorActivo') || 'Aventurero/a';
+    document.getElementById('nombre-jugador').textContent = nombre;
+  </script>
+</body>
+</html>

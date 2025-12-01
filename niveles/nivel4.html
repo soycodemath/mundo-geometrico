@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivel 4 - Mundo Geométrico</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/nivel4.css" />
+</head>
+<body>
+  <a href="../dashboard.html" class="back-btn">← Volver</a>
+
+  <div class="nivel-container">
+    <h2 class="nivel-titulo">Nivel 4: Fórmulas en Acción</h2>
+    
+    <div class="contador">Errores: <span id="errores">0</span>/3</div>
+    
+    <div class="mensaje" id="mensaje"></div>
+
+    <div class="problema-container">
+      <img id="imagen-solido" class="solido-img" alt="Sólido geométrico">
+      
+      <div class="datos-problema" id="datos-problema">
+        <!-- Ej: "Un cubo tiene 5 cm de lado. ¿Cuál es su área total?" -->
+      </div>
+
+      <div class="formula-ayuda" id="formula-ayuda">
+        <!-- Fórmula: A = 6 × l² -->
+      </div>
+
+      <input type="number" id="respuesta-input" class="respuesta-input" step="0.01" placeholder="Escribe el área (en cm²)">
+      <button id="btn-enviar" class="btn-enviar">✅ Verificar</button>
+    </div>
+
+    <button id="btn-reiniciar" class="btn-reiniciar d-none" onclick="window.location.reload()">
+      ↻ Reiniciar nivel
+    </button>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/niveles/nivel4.js"></script>
+</body>
+</html>

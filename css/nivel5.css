@@ -1,0 +1,154 @@
+/* css/nivel5.css */
+
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #b2ebf2, #4dd0e1);
+  padding: 1rem;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.nivel-container {
+  max-width: 650px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  background: #b3e5fc;
+  color: #01579b;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.back-btn:hover {
+  background: #81d4fa;
+}
+
+.nivel-titulo {
+  text-align: center;
+  color: #01579b;
+  margin-bottom: 1.2rem;
+  font-size: 1.8rem;
+}
+
+.contador {
+  text-align: right;
+  font-weight: bold;
+  color: #d32f2f;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.mensaje {
+  text-align: center;
+  margin: 0.8rem 0;
+  min-height: 1.5rem;
+  font-weight: bold;
+  color: #006064;
+  font-size: 1.2rem;
+}
+
+.solido-img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  margin: 1.2rem auto;
+  background: #e0f7fa;
+  border-radius: 12px;
+  padding: 10px;
+  display: block;
+  border: 2px solid #26c6da;
+}
+
+.datos-problema {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 1rem 0;
+  color: #004d40;
+  font-weight: bold;
+}
+
+.formula-ayuda {
+  background: #e0f2f1;
+  border-left: 4px solid #0097a7;
+  padding: 0.8rem;
+  margin: 1rem 0;
+  font-family: monospace;
+  color: #00695c;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.unidad-ayuda {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #00838f;
+  margin: 0.8rem 0;
+  font-style: italic;
+}
+
+.respuesta-input {
+  width: 140px;
+  padding: 0.7rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border: 2px solid #26c6da;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+
+.btn-enviar {
+  background: #00897b;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-enviar:hover {
+  background: #00796b;
+}
+
+.btn-reiniciar {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  background: #00838f;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-reiniciar:hover {
+  background: #006064;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .solido-img {
+    width: 140px;
+    height: 140px;
+  }
+  .nivel-titulo {
+    font-size: 1.5rem;
+  }
+  .respuesta-input {
+    width: 120px;
+  }
+}

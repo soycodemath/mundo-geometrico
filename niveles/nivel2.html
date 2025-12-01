@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivel 2 - Mundo Geométrico</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/nivel2.css" />
+</head>
+<body>
+  <a href="../dashboard.html" class="back-btn">← Volver</a>
+
+  <div class="nivel-container">
+    <h2 class="nivel-titulo">Nivel 2: Guardianes de los Elementos</h2>
+    
+    <div class="contador">Errores: <span id="errores">0</span>/3</div>
+    
+    <div class="mensaje" id="mensaje"></div>
+
+    <img id="imagen-solido" class="solido-img" alt="Sólido geométrico">
+
+    <div id="pregunta-container" class="pregunta-container">
+      <!-- Aquí aparecerá: "¿Cuántas caras tiene este sólido?" -->
+      <h3 id="texto-pregunta"></h3>
+      <input type="number" id="respuesta-input" class="respuesta-input" min="0" max="20" placeholder="Escribe un número">
+      <button id="btn-enviar" class="btn-enviar">✅ Verificar</button>
+    </div>
+
+    <button id="btn-reiniciar" class="btn-reiniciar d-none" onclick="window.location.reload()">
+      ↻ Reiniciar nivel
+    </button>
+  </div>
+  
+  <script src="../js/storage.js"></script>
+  <script src="../js/niveles/nivel2.js"></script>
+</body>
+</html>
